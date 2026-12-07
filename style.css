@@ -67,3 +67,23 @@
     bottom: 400px
 }
 
+.ipadimg{
+    margin-top: 50px;
+    background-image: url(img/ipad.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;   
+    align-items: center;   
+    
+    justify-content: flex-end;
+    padding-right: 300px;
+}    
+
+
+.ipadtxt{
+    text-align: center;
+}
