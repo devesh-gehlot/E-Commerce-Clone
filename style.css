@@ -14,9 +14,10 @@
     justify-content: center;
     align-items: center;
     justify-content: space-evenly;
+    position: sticky;
 }
 .nav-logo{
-    height: 44px ;
+    height: 40px ;
     margin-left: 1rem;
 }
 .logo{
@@ -27,8 +28,6 @@
     height: 35px;
     width: 30px;
 }
-
-
 
 .discount{
     height: 52px;
@@ -97,7 +96,6 @@
 }
 
 .box{
-    border: 2px solid black;
     height: 490px;
     width: 492px;
     margin: 20px;
@@ -137,12 +135,36 @@
     text-align: center;
     position: relative;
     top: 350px;
-
 }
 
 .box2txt{
    text-align: center;
    position: relative;
    top: 20px;
+}
+
+.appletv{
+    height: 400px
+}
+.appletvimg{   
+    background-image: url(img/f1.jpg);
+    height: 365px;
+    width: 688px ;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding-left: 600px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: end;  
+}
+
+
+.wacthbtn{
+    background-color: black;
+    color: white;
+    margin: 30px;
+    margin-right: 300px;
 }
 
