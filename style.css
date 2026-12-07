@@ -86,4 +86,63 @@
 
 .ipadtxt{
     text-align: center;
+    font-size: larger;
 }
+
+.b4ox{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly
+    
+}
+
+.box{
+    border: 2px solid black;
+    height: 490px;
+    width: 492px;
+    margin: 20px;
+}
+
+
+.boximg{
+    
+    background-position: center;
+    background-size: cover;
+    height: 490px;
+}
+
+.box1img{
+    background-image: url(img/big-apple-logo.jpg);
+}
+.box2img{
+    background-image: url(img/airpode-image.jpg);
+}
+.box3img{
+    background-image: url(img/apple-watch.jpg);
+}
+.box4img{
+    background-image: url(img/mac-neno.jpg);
+}
+
+.uptxt{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
+.dntxt{
+    font-size: large;
+}
+
+.box1txt{
+    text-align: center;
+    position: relative;
+    top: 350px;
+
+}
+
+.box2txt{
+   text-align: center;
+   position: relative;
+   top: 20px;
+}
+
