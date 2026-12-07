@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+
+.navbar{
+    height: 44px;
+    background-color: aqua;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 44px ;
+    margin-left: 1rem;
+}
+.logo{
+    background-image: url(img/apple-logo.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    height: 35px;
+    width: 30px;
+}
+.name{
+    display: flex;
+    justify-content: space-evenly;
+}
+.icon{
+    display: flex;
+    
+}
