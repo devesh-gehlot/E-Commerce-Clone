@@ -6,6 +6,8 @@
 
 .navbar{
     height: 44px;
+    font-size: small;
+    font-weight: lighter;
     background-color: aqua;
     color: black;
     display: flex;
@@ -25,11 +27,43 @@
     height: 35px;
     width: 30px;
 }
-.name{
+
+
+
+.discount{
+    height: 52px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
+    align-items: center;
 }
-.icon{
+
+.iphone{
+    text-align: center;
     display: flex;
-    
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    background-color: whitesmoke;  
+    height: 550px;
 }
+.butn1{
+    border-radius: 15px;
+    background-color: #0071e3; 
+    height: 35px;
+    border: 0px ; 
+    color: white;
+}
+.iphone-img{
+    background-image: url(img/iphone-duo\ Background\ Removed.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    position: relative;
+    top: 70px;
+}
+.phone-text{
+    position: relative;
+    bottom: 400px
+}
+
