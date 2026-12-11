@@ -1,6 +1,6 @@
 # E-Commerce-Clone
 Try out -
-https://apple-home-page-clone-beta.vercel.app/
+https://apple-home-page-clone-devesh.vercel.app/
 <br> <br>
 <h1>Apple Home Page Clone</h1>
 
