@@ -1,5 +1,5 @@
 # E-Commerce-Clone
-Try on this domain -
+Try out -
 https://apple-home-page-clone-beta.vercel.app/
 <br> <br>
 <h1>Apple Home Page Clone</h1>
